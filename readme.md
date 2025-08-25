@@ -1,0 +1,1 @@
+md means mark down, a simple version of markup languages such as HTML
